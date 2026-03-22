@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import Footer from '../components/Footer';
 import footerSvg from '../assets/Footer.svg';
 
@@ -46,25 +47,29 @@ const Work = () => {
               {/* Works List */}
               <div className="flex flex-col gap-[80px] w-full">
                 
-                {/* Item 1: Green Genie */}
-                <div className="flex flex-col gap-[24px] w-full">
-                  <div className="flex flex-col gap-[8px]">
-                    <h3 className="font-inter font-medium text-[#161618] text-[20px] m-0">
-                      Green Genie — Onboarding Flow
-                    </h3>
-                    <p className="font-inter text-[#6B7280] text-[16px] m-0">
-                      Designing a smooth first-time experience for a food delivery app.
-                    </p>
-                  </div>
-                  {/* Horizontal Auto Scroll Gallery */}
-                  <div className="w-full overflow-hidden relative">
-                    <div className="flex gap-[24px] w-max animate-scroll pointer-events-auto" style={{ animationDuration: '30s' }}>
-                      {[...Array(10)].map((_, i) => (
-                        <img key={i} src={sample} alt="Mobile Screen" className="w-[240px] h-[520px] rounded-[24px] object-cover shrink-0 cursor-pointer" />
-                      ))}
+                {/* Item 0: GoodSpace — Case Study Card */}
+                <Link to="/work/identity" className="block w-full group">
+                  <div className="flex flex-col gap-[16px] w-full">
+                    {/* Cover Image */}
+                    <div className="w-full rounded-[16px] overflow-hidden bg-[#0f1b3d] aspect-[1000/562] relative">
+                      <img
+                        src={sample1}
+                        alt="GoodSpace AI"
+                        className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500"
+                      />
+                    </div>
+                    {/* Meta + Title + Description */}
+                    <div className="flex flex-col gap-[8px]">
+                      <span className="font-inter text-[#8c8c8c] text-[14px]">2024 | System Design</span>
+                      <h3 className="font-instrument text-[#2f5bff] text-[28px] leading-tight m-0 group-hover:opacity-80 transition-opacity">
+                        GoodSpace – Product Ecosystem &amp; Design System
+                      </h3>
+                      <p className="font-inter text-[#333334] text-[16px] leading-[1.6] m-0 max-w-[600px]">
+                        Built a unified experience across app and web for an AI-powered hiring platform. Focused on creating structure, consistency, and a design system that scales as the product grows.
+                      </p>
                     </div>
                   </div>
-                </div>
+                </Link>
 
                 {/* Item 2: AI Tool Landing Page */}
                 <div className="flex flex-col gap-[24px] w-full">
